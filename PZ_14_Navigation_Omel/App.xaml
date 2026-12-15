@@ -1,0 +1,22 @@
+﻿<Application x:Class="PZ_14_Navigation_Omel.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:PZ_14_Navigation_Omel.ViewModels"
+             xmlns:views="clr-namespace:PZ_14_Navigation_Omel.Views"
+             xmlns:conv="clr-namespace:PZ_14_Navigation_Omel.Converters">
+    <Application.Resources>
+        <conv:BoolToStatusConverter x:Key="BoolToStatusConverter"/>
+
+        <DataTemplate DataType="{x:Type vm:HomeViewModel}">
+            <views:HomeView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:ItemCreateViewModel}">
+            <views:ItemCreateView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="{x:Type vm:ItemEditViewModel}">
+            <views:ItemEditView/>
+        </DataTemplate>
+    </Application.Resources>
+</Application>
